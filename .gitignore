@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local IDE files
+.vscode/
+.idea/
+
+# Runtime databases and logs
+database/*.db
+database/*.db-*
+logs/
+*.log
+
+# Captured biometric data and generated encodings
+dataset/
+*.pkl
+
+# Large/native model resources copied locally for Windows path compatibility
+face_recognition_models/
+vendor/
+cascades/
+*.whl
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Accidental nested/generated folder from earlier setup
+{auth,liveness,detection,gui,database,dataset,logs,assets}/
